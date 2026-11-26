@@ -16,7 +16,7 @@
 ./gradlew :app:assembleRelease -PsplitApks=true
 ```
 
-Release APK находятся в `app/build/outputs/apk/release/`, AAB — в `app/build/outputs/bundle/release/`. Локальные release-сборки требуют подписи перед распространением. Подписанные APK доступны в [GitHub Releases](https://github.com/5avik/N.Island/releases). Универсальный APK поддерживает все четыре ABI. Для публикации через Google Play потребуется декларация foreground service типа `specialUse`.
+Release APK находятся в `app/build/outputs/apk/release/`, AAB — в `app/build/outputs/bundle/release/`. Локальные release-сборки требуют подписи перед распространением. Артефакты и статус их подписи доступны в [GitHub Releases](https://github.com/5avik/N.Island/releases). Универсальный APK поддерживает все четыре ABI. Для публикации через Google Play потребуется декларация foreground service типа `specialUse`.
 
 ## Использование
 
